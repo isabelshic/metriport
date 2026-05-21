@@ -105,7 +105,7 @@ export default function MarketingPage() {
       <Testimonial />
 
       <section className="mk-section" style={{ textAlign: 'center', borderBottom: '1px solid var(--border-1)' }}>
-        <div className="eyebrow" style={{ color: 'var(--accent-bright)' }}>GET STARTED</div>
+        <div className="eyebrow" >GET STARTED</div>
         <h2 className="mk-feature-title" style={{ margin: '14px auto 18px', maxWidth: 720 }}>
           Stop wrangling integrations. Start treating patients.
         </h2>

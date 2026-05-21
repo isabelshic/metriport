@@ -4,7 +4,7 @@ export default function FeatureSplit({ eyebrow, title, body, bullets, visual, re
   return (
     <section className={'mk-feature' + (reverse ? ' is-reverse' : '')}>
       <div className="mk-feature-copy">
-        <div className="eyebrow" style={{ color: 'var(--accent-bright)' }}>{eyebrow}</div>
+        <div className="eyebrow" >{eyebrow}</div>
         <h2 className="mk-feature-title">{title}</h2>
         <p className="mk-feature-body">{body}</p>
         {bullets && (

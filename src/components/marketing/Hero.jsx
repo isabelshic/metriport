@@ -6,10 +6,10 @@ export default function Hero() {
       <div className="mk-hero-grid" />
       <div className="mk-hero-inner">
         <div className="mk-hero-copy">
-          <div className="eyebrow" style={{ color: 'var(--accent-bright)' }}>UNIVERSAL API · 300M+ PATIENTS</div>
+          <div className="eyebrow" style={{ color: 'var(--fg-3)' }}>UNIVERSAL API · 300M+ PATIENTS</div>
           <h1 className="mk-hero-title">
             Comprehensive patient<br />
-            medical data in <span className="mk-hero-accent">seconds</span>,<br />
+            medical data in <span style={{ color: 'var(--fg-2)' }}>seconds</span>,<br />
             not weeks.
           </h1>
           <p className="mk-hero-sub">

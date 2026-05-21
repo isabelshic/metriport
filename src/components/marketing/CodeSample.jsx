@@ -36,7 +36,7 @@ export default function CodeSample() {
   return (
     <section className="mk-code">
       <div className="mk-code-copy">
-        <div className="eyebrow" style={{ color: 'var(--accent-bright)' }}>DEVELOPER-FIRST</div>
+        <div className="eyebrow" >DEVELOPER-FIRST</div>
         <h2 className="mk-feature-title">One integration. Everything.</h2>
         <p className="mk-feature-body">
           Pull a patient's full longitudinal record in a single call. FHIR-native, SDKs in every language, webhook + polling support. Sandbox keys in two minutes.

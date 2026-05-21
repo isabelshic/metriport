@@ -215,7 +215,7 @@ p, .body {
 }
 .eyebrow, .label-mono {
   font-family: var(--font-mono);
-  font-weight: 500;
+  font-weight: 300;
   font-size: var(--fs-micro);
   text-transform: uppercase;
   letter-spacing: var(--tr-mono-eyebrow);
@@ -223,6 +223,7 @@ p, .body {
 }
 .breadcrumb {
   font-family: var(--font-mono);
+  font-weight: 300;
   font-size: var(--fs-small);
   letter-spacing: 0.02em;
   color: var(--fg-3);
@@ -272,7 +273,7 @@ a:focus-visible {
 /* ---------- COMPONENT BASES ---------- */
 .btn {
   font-family: var(--font-display);
-  font-weight: 500;
+  font-weight: 400;
   font-size: var(--fs-small);
   letter-spacing: 0.01em;
   height: 40px;
@@ -350,7 +351,7 @@ a:focus-visible {
 .badge {
   font-family: var(--font-mono);
   font-size: 11px;
-  font-weight: 500;
+  font-weight: 300;
   letter-spacing: var(--tr-mono-eyebrow);
   text-transform: uppercase;
   padding: 3px 8px;

@@ -20,20 +20,20 @@ export default function NetworkDiagram() {
         <g key={i}>
           <rect x="20" y={s.y} width="140" height="34" rx="2" fill="#0A0A0B" stroke="rgba(244,244,246,0.32)"/>
           <text x="34" y={s.y + 22} fontFamily="DM Mono, monospace" fontSize="10" letterSpacing="0.10em" fill="rgba(244,244,246,0.72)">{s.label}</text>
-          <line x1="160" y1={s.y + 17} x2="280" y2="210" stroke="rgba(139,92,246,0.45)" strokeWidth="1" strokeDasharray="2 4">
+          <line x1="160" y1={s.y + 17} x2="280" y2="210" stroke="rgba(244,244,246,0.18)" strokeWidth="1" strokeDasharray="2 4">
             <animate attributeName="stroke-dashoffset" from="0" to="-6" dur="1.2s" repeatCount="indefinite" />
           </line>
         </g>
       ))}
 
-      <rect x="280" y="180" width="120" height="64" rx="2" fill="#0A0A0B" stroke="#8B5CF6" strokeWidth="1.5"/>
-      <circle cx="340" cy="200" r="3.5" fill="#8B5CF6">
+      <rect x="280" y="180" width="120" height="64" rx="2" fill="#0A0A0B" stroke="rgba(244,244,246,0.40)" strokeWidth="1.5"/>
+      <circle cx="340" cy="200" r="3.5" fill="rgba(244,244,246,0.60)">
         <animate attributeName="r" values="3.5;5;3.5" dur="1.4s" repeatCount="indefinite" />
       </circle>
-      <text x="340" y="234" textAnchor="middle" fontFamily="DM Mono, monospace" fontSize="11" letterSpacing="0.10em" fill="#A78BFA">METRIPORT</text>
+      <text x="340" y="234" textAnchor="middle" fontFamily="DM Mono, monospace" fontSize="11" letterSpacing="0.10em" fill="rgba(244,244,246,0.50)">METRIPORT</text>
 
-      <line x1="400" y1="210" x2="460" y2="210" stroke="#8B5CF6" strokeWidth="1.25"/>
-      <polygon points="460,210 452,206 452,214" fill="#8B5CF6"/>
+      <line x1="400" y1="210" x2="460" y2="210" stroke="rgba(244,244,246,0.40)" strokeWidth="1.25"/>
+      <polygon points="460,210 452,206 452,214" fill="rgba(244,244,246,0.40)"/>
     </svg>
   )
 }

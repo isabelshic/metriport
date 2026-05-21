@@ -56,7 +56,7 @@
   font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase;
   padding: 0 12px; height: 100%; cursor: pointer;
 }
-.env-toggle button.on { background: var(--accent); color: white; }
+.env-toggle button.on { background: var(--bg-3); color: var(--fg-1); }
 .env-toggle button:not(.on):hover { color: var(--fg-1); }
 
 .tb-icon-btn {
@@ -98,7 +98,7 @@
 }
 .rail-link:hover { background: var(--bg-2); color: var(--fg-1); text-decoration: none; }
 .rail-link.is-active { background: var(--bg-2); color: var(--fg-1); }
-.rail-link.is-active svg { color: var(--accent-bright); }
+.rail-link.is-active svg { color: var(--fg-1); }
 .rail-link svg { width: 16px; height: 16px; color: var(--fg-3); flex-shrink: 0; }
 .rail-link .count {
   margin-left: auto; font-family: var(--font-mono); font-size: 10px; color: var(--fg-3);
@@ -112,14 +112,14 @@
   background: var(--bg-0);
 }
 .page-head h1 {
-  margin: 0; font-family: var(--font-display); font-weight: 600; font-size: 28px;
+  margin: 0; font-family: var(--font-display); font-weight: 500; font-size: 28px;
   letter-spacing: -0.02em; color: var(--fg-1);
 }
 .page-head .crumb {
   font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase;
-  color: var(--fg-3); margin-bottom: 6px;
+  color: var(--fg-3); margin-bottom: 6px; font-weight: 300;
 }
-.page-head .crumb b { color: var(--fg-1); font-weight: 500; }
+.page-head .crumb b { color: var(--fg-1); font-weight: 400; }
 
 .toolbar {
   display: flex; align-items: center; gap: 12px;
@@ -133,7 +133,7 @@
   cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
 }
 .toolbar .filter-pill:hover { background: var(--bg-1); color: var(--fg-1); }
-.toolbar .filter-pill.on { background: var(--accent-tint); color: var(--accent-bright); border-color: transparent; }
+.toolbar .filter-pill.on { background: var(--bg-2); color: var(--fg-1); border-color: var(--border-2); }
 .toolbar .spacer { flex: 1; }
 
 /* === Patient table === */
@@ -178,7 +178,7 @@
 }
 .dash-card h3 {
   margin: 0; font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.10em;
-  text-transform: uppercase; color: var(--fg-3); font-weight: 500;
+  text-transform: uppercase; color: var(--fg-3); font-weight: 300;
 }
 .dash-card .row {
   display: flex; justify-content: space-between; align-items: baseline;
@@ -200,7 +200,7 @@
   font-family: var(--font-mono); font-size: 12px; color: var(--fg-3); letter-spacing: 0.04em;
 }
 .tl-dot {
-  width: 8px; height: 8px; border-radius: 999px; background: var(--accent);
+  width: 8px; height: 8px; border-radius: 999px; background: var(--fg-2);
   margin-top: 6px; box-shadow: 0 0 0 2px var(--bg-0);
 }
 .tl-dot.muted { background: var(--fg-4); }
@@ -221,7 +221,7 @@
   transition: color var(--dur-fast) var(--ease-out);
 }
 .tabs button:hover { color: var(--fg-1); }
-.tabs button.on { color: var(--fg-1); border-bottom-color: var(--accent); }
+.tabs button.on { color: var(--fg-1); border-bottom-color: var(--fg-2); }
 .tabs button .count {
   margin-left: 6px; font-family: var(--font-mono); font-size: 11px; color: var(--fg-3);
 }
@@ -232,7 +232,7 @@
   padding: 12px 0; border-bottom: 1px solid var(--border-1); align-items: center;
 }
 .webhook-log .entry .time { font-family: var(--font-mono); font-size: 12px; color: var(--fg-3); }
-.webhook-log .entry .verb { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent-bright); }
+.webhook-log .entry .verb { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--fg-2); font-weight: 300; }
 .webhook-log .entry .path { font-family: var(--font-mono); font-size: 13px; color: var(--fg-1); }
 
 /* API keys */
