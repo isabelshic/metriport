@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"/>
+<title>Mono type</title>
+<link rel="stylesheet" href="../colors_and_type.css"/>
+<style>
+  html, body { margin: 0; padding: 0; background: var(--bg-0); }
+  .frame { width: 700px; padding: 28px 32px; box-sizing: border-box; }
+  .stack { display: flex; flex-direction: column; gap: 14px; }
+  .eyebrow { font-family: var(--font-mono); font-weight: 500; font-size: 12px; text-transform: uppercase; letter-spacing: 0.10em; color: var(--accent-bright); }
+  .label  { font-family: var(--font-mono); font-weight: 500; font-size: 13px; color: var(--fg-2); }
+  .crumb  { font-family: var(--font-mono); font-size: 13px; color: var(--fg-3); }
+  .crumb b { color: var(--fg-1); font-weight: 500; }
+  .code   { font-family: var(--font-mono); font-size: 13px; color: var(--fg-1); background: var(--bg-1); padding: 8px 12px; border: 1px solid var(--border-1); display: inline-block; }
+  .code .kw { color: var(--accent-bright); }
+  .meta {
+    margin-top: 14px;
+    display: flex; gap: 22px;
+    font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.08em;
+    text-transform: uppercase; color: var(--fg-3);
+  }
+  .meta span strong { color: var(--fg-1); font-weight: 500; }
+</style>
+</head>
+<body>
+<div class="frame">
+  <div class="stack">
+    <div class="eyebrow">FHIR R4 · LIVE NETWORK</div>
+    <div class="label">api_key · sk_live_a3f9…</div>
+    <div class="crumb">Dashboard <b>/</b> Patients <b>/</b> Adams, J. <b>/</b> Records</div>
+    <div class="code"><span class="kw">GET</span> /medical/v1/patient/{id}/consolidated</div>
+  </div>
+  <div class="meta">
+    <span>Family · <strong>DM Mono</strong></span>
+    <span>Wt · <strong>400 / 500</strong></span>
+    <span>Role · <strong>Labels · Breadcrumbs · Code</strong></span>
+  </div>
+</div>
+</body>
+</html>

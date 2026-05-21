@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Metriport — Provider Dashboard</title>
+  <link rel="stylesheet" href="../../colors_and_type.css"/>
+  <link rel="stylesheet" href="dashboard.css"/>
+  <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+</head>
+<body>
+<div id="root"></div>
+
+<script type="text/babel" src="TopBar.jsx"></script>
+<script type="text/babel" src="SideRail.jsx"></script>
+<script type="text/babel" src="PatientList.jsx"></script>
+<script type="text/babel" src="RecordTimeline.jsx"></script>
+<script type="text/babel" src="PatientDetail.jsx"></script>
+<script type="text/babel" src="Developers.jsx"></script>
+<script type="text/babel" src="Toolbar.jsx"></script>
+
+<script type="text/babel">
+function App() {
+  const [view, setView] = React.useState('patients');
+  const [env, setEnv] = React.useState('live');
+  const [patient, setPatient] = React.useState(null);
+
+  React.useEffect(() => {
+    if (window.lucide) window.lucide.createIcons();
+  });
+
+  // When user selects a patient, switch into detail mode
+  React.useEffect(() => {
+    if (patient) setView('patient-detail');
+  }, [patient]);
+
+  // When navigating back from detail
+  React.useEffect(() => {
+    if (view !== 'patient-detail') setPatient(null);
+  }, [view]);
+
+  return (
+    <div className="dash">
+      <SideRail view={view === 'patient-detail' ? 'patients' : view} setView={setView}/>
+      <TopBar env={env} setEnv={setEnv}/>
+      <main className="dash-main">
+        {view === 'patients' && (
+          <>
+            <div className="page-head">
+              <div className="crumb">DASHBOARD <span style={{opacity:0.4}}>/</span> <b>PATIENTS</b></div>
+              <h1>Patients</h1>
+            </div>
+            <PatientsToolbar count={PATIENTS.length}/>
+            <PatientList selectedId={null} onSelect={setPatient}/>
+          </>
+        )}
+
+        {view === 'patient-detail' && patient && (
+          <>
+            <div className="page-head">
+              <div className="crumb">
+                DASHBOARD <span style={{opacity:0.4}}>/</span> PATIENTS <span style={{opacity:0.4}}>/</span> <b>{patient.name.toUpperCase()}</b>
+              </div>
+            </div>
+            <PatientDetail patient={patient} onBack={() => setView('patients')}/>
+          </>
+        )}
+
+        {view === 'developers' && (
+          <>
+            <div className="page-head">
+              <div className="crumb">DASHBOARD <span style={{opacity:0.4}}>/</span> <b>API KEYS</b></div>
+              <h1>Developers</h1>
+            </div>
+            <Developers/>
+          </>
+        )}
+
+        {view === 'records' && (
+          <>
+            <div className="page-head">
+              <div className="crumb">DASHBOARD <span style={{opacity:0.4}}>/</span> <b>RECORDS</b></div>
+              <h1>Records</h1>
+            </div>
+            <div style={{ padding: 28, display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: 16 }}>
+              {[
+                { lbl: 'Total records', v: '2,148,290', d: '↑ 8.4% wk' },
+                { lbl: 'Documents · 24h', v: '14,206', d: '↑ 12% wk' },
+                { lbl: 'Avg. retrieval', v: '3.2s', d: '↓ 0.4s wk' },
+                { lbl: 'Storage', v: '142 GB', d: 'of 500 GB' },
+              ].map(s => (
+                <div key={s.lbl} className="dash-card">
+                  <h3>{s.lbl}</h3>
+                  <div style={{ fontFamily: 'var(--font-display)', fontWeight:600, fontSize:32, letterSpacing:'-0.02em', color: 'var(--fg-1)', lineHeight: 1 }}>{s.v}</div>
+                  <div style={{ fontFamily: 'var(--font-mono)', fontSize:11, color: 'var(--success)' }}>{s.d}</div>
+                </div>
+              ))}
+            </div>
+            <div style={{ padding: '0 28px 28px' }}>
+              <div className="dash-card">
+                <h3>RECENT QUERIES</h3>
+                <RecordTimeline/>
+              </div>
+            </div>
+          </>
+        )}
+
+        {!['patients','patient-detail','developers','records'].includes(view) && (
+          <div style={{ padding: 28 }}>
+            <div className="page-head" style={{ borderBottom: 0, paddingLeft: 0 }}>
+              <div className="crumb">DASHBOARD <span style={{opacity:0.4}}>/</span> <b>{view.toUpperCase()}</b></div>
+              <h1>{view.charAt(0).toUpperCase() + view.slice(1)}</h1>
+            </div>
+            <div className="dash-card" style={{ marginTop: 16, padding: 64, alignItems: 'center', textAlign: 'center', color: 'var(--fg-3)' }}>
+              <i data-lucide="construction" style={{ width: 28, height: 28, marginBottom: 10 }}></i>
+              <div style={{ fontFamily: 'var(--font-mono)', fontSize: 12, letterSpacing: '0.08em', textTransform: 'uppercase' }}>
+                {view} view · stub
+              </div>
+              <p style={{ fontFamily: 'var(--font-body)', fontSize: 13, color: 'var(--fg-3)', marginTop: 8, maxWidth: 320 }}>
+                Click <b style={{ color: 'var(--fg-1)' }}>Patients</b> or <b style={{ color: 'var(--fg-1)' }}>API keys</b> in the left rail to demo the kit's primary views.
+              </p>
+            </div>
+          </div>
+        )}
+      </main>
+    </div>
+  );
+}
+
+const root = ReactDOM.createRoot(document.getElementById('root'));
+root.render(<App/>);
+
+const observer = new MutationObserver(() => { if (window.lucide) window.lucide.createIcons(); });
+observer.observe(document.getElementById('root'), { childList: true, subtree: true });
+</script>
+</body>
+</html>

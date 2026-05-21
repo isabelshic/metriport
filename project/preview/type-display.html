@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"/>
+<title>Display type</title>
+<link rel="stylesheet" href="../colors_and_type.css"/>
+<style>
+  html, body { margin: 0; padding: 0; background: var(--bg-0); }
+  .frame { width: 700px; padding: 28px 32px; box-sizing: border-box; }
+  .specimen {
+    font-family: var(--font-display); font-weight: 600; font-size: 72px;
+    letter-spacing: -0.02em; line-height: 1; color: var(--fg-1); margin: 0;
+  }
+  .specimen .accent { color: var(--accent); }
+  .meta {
+    margin-top: 22px;
+    display: flex; gap: 22px;
+    font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.08em;
+    text-transform: uppercase; color: var(--fg-3);
+  }
+  .meta span strong { color: var(--fg-1); font-weight: 500; }
+</style>
+</head>
+<body>
+<div class="frame">
+  <p class="specimen">Space&nbsp;Grotesk<span class="accent">.</span></p>
+  <div class="meta">
+    <span>Family · <strong>Space Grotesk</strong></span>
+    <span>Wt · <strong>500 / 600 / 700</strong></span>
+    <span>Tracking · <strong>−0.02em</strong></span>
+    <span>Role · <strong>Display / Headings</strong></span>
+  </div>
+</div>
+</body>
+</html>

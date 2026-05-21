@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"/>
+<title>Stat tiles</title>
+<link rel="stylesheet" href="../colors_and_type.css"/>
+<style>
+  html, body { margin: 0; padding: 0; background: var(--bg-0); }
+  .frame { width: 700px; padding: 22px 32px; box-sizing: border-box; }
+  .row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  .tile {
+    background: var(--bg-1);
+    border: 1px solid var(--border-1);
+    border-radius: 6px;
+    padding: 16px;
+    display: flex; flex-direction: column; gap: 8px;
+  }
+  .tile .lbl { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.10em; text-transform: uppercase; color: var(--fg-3); }
+  .tile .val { font-family: var(--font-display); font-weight: 600; font-size: 28px; color: var(--fg-1); letter-spacing: -0.02em; line-height: 1; }
+  .tile .delta { font-family: var(--font-mono); font-size: 11px; color: var(--success); }
+  .tile .delta.dn { color: var(--danger); }
+  .title { font-family: var(--font-display); font-weight: 600; font-size: 14px; color: var(--fg-1); margin: 0 0 14px;}
+</style>
+</head>
+<body>
+<div class="frame">
+  <p class="title">Stat tiles</p>
+  <div class="row">
+    <div class="tile">
+      <span class="lbl">Patients linked</span>
+      <span class="val">12,408</span>
+      <span class="delta">↑ 8.4% wk</span>
+    </div>
+    <div class="tile">
+      <span class="lbl">Records pulled</span>
+      <span class="val">2.1M</span>
+      <span class="delta">↑ 12% wk</span>
+    </div>
+    <div class="tile">
+      <span class="lbl">Avg. retrieval</span>
+      <span class="val">3.2<span style="font-size:14px; color: var(--fg-3); margin-left:2px;">s</span></span>
+      <span class="delta dn">↓ 0.4s wk</span>
+    </div>
+    <div class="tile">
+      <span class="lbl">Webhook health</span>
+      <span class="val" style="color: var(--success);">99.99%</span>
+      <span class="delta">● Live</span>
+    </div>
+  </div>
+</div>
+</body>
+</html>

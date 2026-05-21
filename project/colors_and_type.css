@@ -1,0 +1,382 @@
+/* =========================================================================
+   Metriport Design System — Tokens
+   Sci-fi minimalist. Black/white spine, violet accent.
+   Space Grotesk (display) · Roboto (body) · DM Mono (labels/code)
+   ========================================================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Roboto:wght@400;500;700&family=DM+Mono:wght@400;500&display=swap');
+
+/* ---------- BASE TOKENS (dark is default) ---------- */
+:root {
+  /* Surfaces — dark */
+  --bg-0: #0A0A0B;             /* page */
+  --bg-1: #111114;             /* panel */
+  --bg-2: #17171C;             /* raised / hover */
+  --bg-3: #1F1F26;             /* active / pressed */
+  --bg-inverse: #F7F7F8;
+
+  /* Foreground — dark mode */
+  --fg-1: #F4F4F6;             /* primary text */
+  --fg-2: rgba(244, 244, 246, 0.72); /* secondary */
+  --fg-3: rgba(244, 244, 246, 0.48); /* muted / tertiary */
+  --fg-4: rgba(244, 244, 246, 0.28); /* disabled */
+
+  /* Borders */
+  --border-1: rgba(255, 255, 255, 0.08);
+  --border-2: rgba(255, 255, 255, 0.14);
+  --border-strong: rgba(255, 255, 255, 0.24);
+
+  /* Accent — violet */
+  --accent: #8B5CF6;
+  --accent-bright: #A78BFA;
+  --accent-dim: #6D28D9;
+  --accent-deep: #4C1D95;
+  --accent-tint: rgba(139, 92, 246, 0.12);
+  --accent-ring: rgba(139, 92, 246, 0.40);
+
+  /* Neutral scale (universal — both modes) */
+  --neutral-0:  #FFFFFF;
+  --neutral-50: #F7F7F8;
+  --neutral-100:#EDEDEF;
+  --neutral-200:#D8D8DC;
+  --neutral-300:#B6B6BC;
+  --neutral-400:#86868E;
+  --neutral-500:#5C5C66;
+  --neutral-600:#3F3F46;
+  --neutral-700:#27272D;
+  --neutral-800:#17171C;
+  --neutral-900:#0A0A0B;
+
+  /* Semantic */
+  --success: #34D399;
+  --success-bg: rgba(52, 211, 153, 0.12);
+  --warn:    #FBBF24;
+  --warn-bg: rgba(251, 191, 36, 0.14);
+  --danger:  #F87171;
+  --danger-bg: rgba(248, 113, 113, 0.14);
+  --info:    #60A5FA;
+  --info-bg: rgba(96, 165, 250, 0.14);
+
+  /* Type families */
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-body:    "Roboto", ui-sans-serif, system-ui, sans-serif;
+  --font-mono:    "DM Mono", ui-monospace, "SF Mono", Menlo, monospace;
+
+  /* Type scale (rem) */
+  --fs-display: 4rem;     /* 64 */
+  --fs-h1:      3rem;     /* 48 */
+  --fs-h2:      2.25rem;  /* 36 */
+  --fs-h3:      1.625rem; /* 26 */
+  --fs-h4:      1.25rem;  /* 20 */
+  --fs-body:    1rem;     /* 16 */
+  --fs-small:   0.875rem; /* 14 */
+  --fs-micro:   0.75rem;  /* 12 */
+
+  /* Line heights */
+  --lh-tight:  1.05;
+  --lh-snug:   1.2;
+  --lh-normal: 1.5;
+  --lh-loose:  1.7;
+
+  /* Tracking */
+  --tr-tight:  -0.02em;
+  --tr-snug:   -0.01em;
+  --tr-normal: 0;
+  --tr-wide:   0.04em;
+  --tr-mono-eyebrow: 0.08em;
+
+  /* Spacing (8-base) */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 20px;
+  --sp-6: 24px;
+  --sp-8: 32px;
+  --sp-10: 40px;
+  --sp-12: 48px;
+  --sp-16: 64px;
+  --sp-20: 80px;
+  --sp-24: 96px;
+  --sp-32: 128px;
+
+  /* Radius */
+  --r-0: 0;
+  --r-1: 4px;   /* buttons, inputs, badges */
+  --r-2: 8px;   /* cards */
+  --r-3: 12px;  /* modals */
+  --r-full: 999px;
+
+  /* Shadows (light mode only — dark relies on bg stepping) */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.08);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.2, 0, 0.2, 1);
+  --dur-instant: 60ms;
+  --dur-fast: 120ms;
+  --dur-base: 200ms;
+
+  /* Layout */
+  --container-max: 1440px;
+  --nav-h: 60px;
+  --rail-w: 240px;
+  --rail-w-collapsed: 56px;
+
+  /* Grid texture overlay (used as background-image) */
+  --grid-line: rgba(255, 255, 255, 0.04);
+  --grid-bg-image:
+    linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px);
+  --grid-bg-size: 48px 48px;
+}
+
+/* ---------- LIGHT MODE OVERRIDES ---------- */
+[data-theme="light"] {
+  --bg-0: #FFFFFF;
+  --bg-1: #F7F7F8;
+  --bg-2: #EDEDEF;
+  --bg-3: #D8D8DC;
+  --bg-inverse: #0A0A0B;
+
+  --fg-1: #0A0A0B;
+  --fg-2: rgba(10, 10, 11, 0.70);
+  --fg-3: rgba(10, 10, 11, 0.48);
+  --fg-4: rgba(10, 10, 11, 0.28);
+
+  --border-1: rgba(10, 10, 11, 0.08);
+  --border-2: rgba(10, 10, 11, 0.14);
+  --border-strong: rgba(10, 10, 11, 0.28);
+
+  --grid-line: rgba(10, 10, 11, 0.04);
+}
+
+/* ---------- BASE ELEMENTS ---------- */
+html, body {
+  background: var(--bg-0);
+  color: var(--fg-1);
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  line-height: var(--lh-normal);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* ---------- SEMANTIC TYPE ---------- */
+.display, h1.display {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: var(--fs-display);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--tr-tight);
+}
+h1, .h1 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: var(--fs-h1);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--tr-tight);
+}
+h2, .h2 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: var(--fs-h2);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--tr-snug);
+}
+h3, .h3 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: var(--fs-h3);
+  line-height: var(--lh-snug);
+}
+h4, .h4 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: var(--fs-h4);
+  line-height: var(--lh-snug);
+}
+p, .body {
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  line-height: var(--lh-normal);
+  color: var(--fg-1);
+}
+.small {
+  font-size: var(--fs-small);
+  line-height: var(--lh-normal);
+  color: var(--fg-2);
+}
+.micro {
+  font-size: var(--fs-micro);
+  line-height: var(--lh-normal);
+  color: var(--fg-3);
+}
+.eyebrow, .label-mono {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: var(--fs-micro);
+  text-transform: uppercase;
+  letter-spacing: var(--tr-mono-eyebrow);
+  color: var(--fg-3);
+}
+.breadcrumb {
+  font-family: var(--font-mono);
+  font-size: var(--fs-small);
+  letter-spacing: 0.02em;
+  color: var(--fg-3);
+}
+code, .code, kbd, samp {
+  font-family: var(--font-mono);
+  font-size: 0.92em;
+  color: var(--fg-1);
+  background: var(--bg-2);
+  padding: 2px 6px;
+  border-radius: var(--r-1);
+}
+pre.code-block {
+  font-family: var(--font-mono);
+  background: var(--bg-1);
+  border: 1px solid var(--border-1);
+  border-radius: var(--r-0);
+  padding: var(--sp-4);
+  color: var(--fg-1);
+  overflow-x: auto;
+}
+
+/* ---------- LINKS ---------- */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: var(--r-1);
+}
+
+/* ---------- UTILITY ---------- */
+.fg-1 { color: var(--fg-1); }
+.fg-2 { color: var(--fg-2); }
+.fg-3 { color: var(--fg-3); }
+.fg-accent { color: var(--accent); }
+.bg-0 { background: var(--bg-0); }
+.bg-1 { background: var(--bg-1); }
+.bg-2 { background: var(--bg-2); }
+
+/* ---------- COMPONENT BASES ---------- */
+.btn {
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-size: var(--fs-small);
+  letter-spacing: 0.01em;
+  height: 40px;
+  padding: 0 var(--sp-5);
+  border-radius: var(--r-1);
+  border: 1px solid transparent;
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  cursor: pointer;
+  transition: background-color var(--dur-fast) var(--ease-out),
+              border-color var(--dur-fast) var(--ease-out),
+              color var(--dur-fast) var(--ease-out),
+              transform var(--dur-instant) var(--ease-out);
+}
+.btn:active { transform: scale(0.98); }
+.btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: #fff;
+}
+.btn-primary:hover { background: var(--accent-bright); }
+.btn-primary:active { background: var(--accent-dim); }
+
+.btn-secondary {
+  background: transparent;
+  color: var(--fg-1);
+  border-color: var(--border-2);
+}
+.btn-secondary:hover {
+  background: var(--bg-2);
+  border-color: var(--border-strong);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--fg-2);
+}
+.btn-ghost:hover {
+  background: var(--bg-2);
+  color: var(--fg-1);
+}
+
+/* Sizes */
+.btn-sm { height: 32px; font-size: var(--fs-micro); padding: 0 var(--sp-3); }
+.btn-lg { height: 48px; font-size: var(--fs-body); padding: 0 var(--sp-6); }
+
+/* Inputs */
+.input {
+  font-family: var(--font-body);
+  font-size: var(--fs-small);
+  height: 40px;
+  padding: 0 var(--sp-3);
+  background: var(--bg-1);
+  border: 1px solid var(--border-1);
+  border-radius: var(--r-1);
+  color: var(--fg-1);
+  transition: border-color var(--dur-fast) var(--ease-out);
+  width: 100%;
+  box-sizing: border-box;
+}
+.input::placeholder { color: var(--fg-3); }
+.input:hover { border-color: var(--border-2); }
+.input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 2px var(--accent-ring);
+}
+
+/* Badges */
+.badge {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: var(--tr-mono-eyebrow);
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border-radius: var(--r-1);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--bg-2);
+  color: var(--fg-2);
+}
+.badge-accent  { background: var(--accent-tint); color: var(--accent-bright); }
+.badge-success { background: var(--success-bg);  color: var(--success); }
+.badge-warn    { background: var(--warn-bg);     color: var(--warn); }
+.badge-danger  { background: var(--danger-bg);   color: var(--danger); }
+.badge-info    { background: var(--info-bg);     color: var(--info); }
+
+/* Card */
+.card {
+  background: var(--bg-1);
+  border-radius: var(--r-2);
+  padding: var(--sp-6);
+  border: 1px solid transparent;
+}
+[data-theme="light"] .card {
+  border-color: var(--border-1);
+}
+.card-featured {
+  border-top: 2px solid var(--accent);
+}

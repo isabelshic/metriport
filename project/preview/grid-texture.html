@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"/>
+<title>Grid texture</title>
+<link rel="stylesheet" href="../colors_and_type.css"/>
+<style>
+  html, body { margin: 0; padding: 0; background: var(--bg-0); }
+  .frame { width: 700px; padding: 22px 32px; box-sizing: border-box; }
+  .title { font-family: var(--font-display); font-weight: 600; font-size: 14px; color: var(--fg-1); margin: 0 0 14px; letter-spacing: 0.01em; }
+  .panel {
+    height: 220px; border: 1px solid var(--border-1); border-radius: 6px; overflow: hidden;
+    background-color: #0A0A0B;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.05) 1px, transparent 1px);
+    background-size: 48px 48px;
+    display: flex; align-items: center; justify-content: center;
+    position: relative;
+  }
+  .ticket {
+    display: flex; flex-direction: column; gap: 6px; padding: 16px 20px;
+    background: var(--bg-1); border: 1px solid var(--border-1); border-radius: 4px;
+  }
+  .ticket .lbl { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.10em; text-transform: uppercase; color: var(--fg-3); }
+  .ticket .val { font-family: var(--font-display); font-weight: 600; font-size: 24px; color: var(--fg-1); letter-spacing: -0.01em; }
+  .sub { font-family: var(--font-mono); font-size: 11px; color: var(--fg-3); letter-spacing: 0.08em; text-transform: uppercase; margin: 10px 0 0; }
+</style>
+</head>
+<body>
+<div class="frame">
+  <p class="title">Background · grid texture</p>
+  <div class="panel">
+    <div class="ticket">
+      <span class="lbl">Patients linked · last 24h</span>
+      <span class="val">12,408</span>
+    </div>
+  </div>
+  <p class="sub">48px grid · 5% white · the only allowed page texture</p>
+</div>
+</body>
+</html>

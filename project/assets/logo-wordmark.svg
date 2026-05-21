@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 40" fill="none">
+  
+  <path d="M8 30 L8 11 L14 11 L20 22 L26 11 L32 11 L32 30" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" stroke-linejoin="miter" fill="none"></path>
+  <circle cx="20" cy="22" r="2.25" fill="#8B5CF6"></circle>
+  
+  <text x="46" y="27" font-family="Space Grotesk, sans-serif" font-size="20" font-weight="600" letter-spacing="-0.02em" fill="currentColor">Metriport</text>
+</svg>

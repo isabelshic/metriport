@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8"/>
+<title>Shadow / elevation</title>
+<link rel="stylesheet" href="../colors_and_type.css"/>
+<style>
+  html, body { margin: 0; padding: 0; background: #F7F7F8; }
+  .frame { width: 700px; padding: 28px 32px; box-sizing: border-box; }
+  .row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+  .card { background: #FFFFFF; height: 96px; border-radius: 8px; border: 1px solid rgba(10,10,11,0.06); display: flex; flex-direction: column; justify-content: flex-end; padding: 12px; }
+  .nm   { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: #0A0A0B; }
+  .px   { font-family: var(--font-mono); font-size: 11px; color: rgba(10,10,11,0.45); margin-top: 2px; }
+  .title { font-family: var(--font-display); font-weight: 600; font-size: 14px; color: #0A0A0B; margin: 0 0 14px;}
+  .sub { font-family: var(--font-mono); font-size: 11px; color: rgba(10,10,11,0.5); letter-spacing: 0.08em; text-transform: uppercase; margin: 0 0 14px;}
+</style>
+</head>
+<body>
+<div class="frame">
+  <p class="title">Shadow · soft, light-mode only</p>
+  <p class="sub">Dark mode differentiates surfaces by color, not shadow</p>
+  <div class="row">
+    <div class="card" style="box-shadow: none;"><span class="nm">flat</span><span class="px">no shadow</span></div>
+    <div class="card" style="box-shadow: 0 1px 2px rgba(0,0,0,0.04);"><span class="nm">shadow-sm</span><span class="px">0 1 2 / 4%</span></div>
+    <div class="card" style="box-shadow: 0 4px 16px rgba(0,0,0,0.06);"><span class="nm">shadow-md</span><span class="px">0 4 16 / 6%</span></div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"/>
+<title>Graphic · pulse / ECG</title>
+<link rel="stylesheet" href="../colors_and_type.css"/>
+<style>
+  html, body { margin: 0; padding: 0; background: var(--bg-0); }
+  .frame { width: 700px; padding: 24px; box-sizing: border-box; }
+  .card {
+    background: var(--bg-1); border: 1px solid var(--border-1); border-radius: 10px;
+    padding: 22px; display: flex; flex-direction: column; gap: 12px;
+    background-image:
+      linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+    background-size: 16px 16px;
+  }
+  .row { display: flex; justify-content: space-between; align-items: baseline; }
+  .label { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--fg-3); }
+  .bpm { font-family: var(--font-display); font-weight: 600; font-size: 32px; letter-spacing: -0.02em; color: var(--fg-1); line-height: 1; }
+  .bpm .u { font-size: 14px; color: var(--fg-3); margin-left: 6px; letter-spacing: 0; }
+  .ecg { height: 110px; width: 100%; }
+  .scale { display: flex; justify-content: space-between; font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.06em; color: var(--fg-4); padding-top: 4px; }
+</style>
+</head>
+<body>
+<div class="frame">
+  <div class="card">
+    <div class="row">
+      <span class="label">REAL-TIME · PATIENT 01HXAB7K3J</span>
+      <span class="bpm">72<span class="u">bpm</span></span>
+    </div>
+    <svg class="ecg" viewBox="0 0 660 110" preserveAspectRatio="none">
+      <!-- Pixel-stepped ECG line -->
+      <polyline
+        points="
+          0,55 30,55 35,55 40,55 45,55
+          50,55 55,55 60,50 65,50 70,55
+          85,55 90,55 95,55 100,55 105,40
+          110,40 115,90 120,90 125,15 130,15
+          135,80 140,80 145,55 150,55 155,55
+          170,55 175,55 180,55 185,55 190,50
+          195,50 200,55 215,55 220,55 225,55
+          230,55 235,40 240,40 245,90 250,90
+          255,15 260,15 265,80 270,80 275,55
+          280,55 295,55 300,55 305,55 310,55
+          315,50 320,50 325,55 340,55 345,55
+          350,55 355,55 360,40 365,40 370,90
+          375,90 380,15 385,15 390,80 395,80
+          400,55 410,55 420,55 430,55 440,50
+          450,50 460,55 470,55 480,40 490,90
+          500,15 510,80 520,55 530,55 540,55
+          550,55 560,55 580,55 600,55 620,55
+          640,55 660,55
+        "
+        fill="none" stroke="#A78BFA" stroke-width="1.75"
+        stroke-linecap="square" stroke-linejoin="miter"/>
+    </svg>
+    <div class="scale">
+      <span>−10s</span><span>−8s</span><span>−6s</span><span>−4s</span><span>−2s</span><span>NOW</span>
+    </div>
+  </div>
+</div>
+</body>
+</html>

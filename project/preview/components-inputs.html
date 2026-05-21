@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"/>
+<title>Inputs</title>
+<link rel="stylesheet" href="../colors_and_type.css"/>
+<style>
+  html, body { margin: 0; padding: 0; background: var(--bg-0); }
+  .frame { width: 700px; padding: 22px 32px; box-sizing: border-box; }
+  .title { font-family: var(--font-display); font-weight: 600; font-size: 14px; color: var(--fg-1); margin: 0 0 4px; }
+  .sub { font-family: var(--font-mono); font-size: 11px; color: var(--fg-3); letter-spacing: 0.08em; text-transform: uppercase; margin: 0 0 16px; }
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .field label { display: block; font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--fg-3); margin-bottom: 6px; }
+  .input.is-focus { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-ring); }
+  .input.is-error { border-color: var(--danger); }
+  .err { font-family: var(--font-mono); font-size: 11px; color: var(--danger); margin-top: 6px; }
+  .ok  { font-family: var(--font-mono); font-size: 11px; color: var(--success); margin-top: 6px; }
+</style>
+</head>
+<body>
+<div class="frame">
+  <p class="title">Form inputs</p>
+  <p class="sub">Default · focus · error</p>
+  <div class="row">
+    <div class="field">
+      <label>Patient ID</label>
+      <input class="input" placeholder="01HXAB7K3J…"/>
+    </div>
+    <div class="field">
+      <label>API key</label>
+      <input class="input is-focus" value="sk_live_a3f9c2"/>
+    </div>
+    <div class="field">
+      <label>Date of birth</label>
+      <input class="input is-error" value="02 / 31 / 1986"/>
+      <div class="err">// invalid date</div>
+    </div>
+    <div class="field">
+      <label>Facility OID</label>
+      <input class="input" value="2.16.840.1.113883.3.7497" readonly/>
+      <div class="ok">✓ validated against HL7</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

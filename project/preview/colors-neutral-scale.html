@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"/>
+<title>Neutral scale</title>
+<link rel="stylesheet" href="../colors_and_type.css"/>
+<style>
+  html, body { margin: 0; padding: 0; background: var(--bg-0); }
+  .frame { width: 700px; padding: 22px 32px; box-sizing: border-box; }
+  .row { display: grid; grid-template-columns: repeat(11, 1fr); gap: 4px; }
+  .col { display: flex; flex-direction: column; gap: 6px; }
+  .chip { height: 56px; border-radius: 3px; }
+  .nm { font-family: var(--font-mono); font-size: 10px; color: var(--fg-3); text-align: center; letter-spacing: 0.04em; }
+  .title { font-family: var(--font-display); font-weight: 600; font-size: 14px; color: var(--fg-1); margin: 0 0 14px; letter-spacing: 0.01em;}
+</style>
+</head>
+<body>
+<div class="frame">
+  <p class="title">Neutral scale · 0 → 900</p>
+  <div class="row">
+    <div class="col"><div class="chip" style="background:#FFFFFF;border:1px solid var(--border-1);"></div><div class="nm">0</div></div>
+    <div class="col"><div class="chip" style="background:#F7F7F8;"></div><div class="nm">50</div></div>
+    <div class="col"><div class="chip" style="background:#EDEDEF;"></div><div class="nm">100</div></div>
+    <div class="col"><div class="chip" style="background:#D8D8DC;"></div><div class="nm">200</div></div>
+    <div class="col"><div class="chip" style="background:#B6B6BC;"></div><div class="nm">300</div></div>
+    <div class="col"><div class="chip" style="background:#86868E;"></div><div class="nm">400</div></div>
+    <div class="col"><div class="chip" style="background:#5C5C66;"></div><div class="nm">500</div></div>
+    <div class="col"><div class="chip" style="background:#3F3F46;"></div><div class="nm">600</div></div>
+    <div class="col"><div class="chip" style="background:#27272D;"></div><div class="nm">700</div></div>
+    <div class="col"><div class="chip" style="background:#17171C;"></div><div class="nm">800</div></div>
+    <div class="col"><div class="chip" style="background:#0A0A0B;"></div><div class="nm">900</div></div>
+  </div>
+</div>
+</body>
+</html>

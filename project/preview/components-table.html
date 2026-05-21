@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"/>
+<title>Table row</title>
+<link rel="stylesheet" href="../colors_and_type.css"/>
+<style>
+  html, body { margin: 0; padding: 0; background: var(--bg-0); }
+  .frame { width: 700px; padding: 22px 32px; box-sizing: border-box; }
+  .title { font-family: var(--font-display); font-weight: 600; font-size: 14px; color: var(--fg-1); margin: 0 0 14px;}
+  table { width: 100%; border-collapse: collapse; }
+  thead th {
+    font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.10em; text-transform: uppercase;
+    color: var(--fg-3); font-weight: 500; text-align: left; padding: 8px 12px;
+    border-bottom: 1px solid var(--border-2);
+  }
+  thead th.r { text-align: right; }
+  tbody td {
+    padding: 12px; font-family: var(--font-body); font-size: 14px; color: var(--fg-1);
+    border-bottom: 1px solid var(--border-1);
+  }
+  tbody td.mono { font-family: var(--font-mono); font-size: 13px; color: var(--fg-2); }
+  tbody td.r { text-align: right; font-variant-numeric: tabular-nums; }
+  tbody tr:hover td { background: var(--bg-1); }
+</style>
+</head>
+<body>
+<div class="frame">
+  <p class="title">Data table · patients</p>
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th><th>DOB</th><th>Status</th><th class="r">Records</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Adams, Jordan</td><td class="mono">1984-03-12</td><td><span class="badge badge-success">● Linked</span></td><td class="r mono">214</td></tr>
+      <tr><td>Bryant, Imani</td><td class="mono">1979-11-02</td><td><span class="badge badge-warn">● Pending</span></td><td class="r mono">—</td></tr>
+      <tr><td>Chen, Wei</td><td class="mono">1992-06-28</td><td><span class="badge badge-success">● Linked</span></td><td class="r mono">87</td></tr>
+      <tr><td>Davila, Rosa</td><td class="mono">1955-01-19</td><td><span class="badge badge-success">● Linked</span></td><td class="r mono">1,402</td></tr>
+    </tbody>
+  </table>
+</div>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"/>
+<title>Icons</title>
+<link rel="stylesheet" href="../colors_and_type.css"/>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<style>
+  html, body { margin: 0; padding: 0; background: var(--bg-0); }
+  .frame { width: 700px; padding: 22px 32px; box-sizing: border-box; }
+  .title { font-family: var(--font-display); font-weight: 600; font-size: 14px; color: var(--fg-1); margin: 0 0 4px;}
+  .sub { font-family: var(--font-mono); font-size: 11px; color: var(--fg-3); letter-spacing: 0.08em; text-transform: uppercase; margin: 0 0 16px;}
+  .grid { display: grid; grid-template-columns: repeat(10, 1fr); gap: 14px; }
+  .icon { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+  .icon i, .icon svg { width: 22px; height: 22px; color: var(--fg-2); stroke-width: 1.5; }
+  .icon span { font-family: var(--font-mono); font-size: 9px; color: var(--fg-3); letter-spacing: 0.04em; }
+  .icon.accent i, .icon.accent svg { color: var(--accent-bright); }
+</style>
+</head>
+<body>
+<div class="frame">
+  <p class="title">Iconography · Lucide · 1.5 stroke</p>
+  <p class="sub">CDN · stroke 1.5 · 24 grid · inherits currentColor</p>
+  <div class="grid">
+    <div class="icon"><i data-lucide="activity"></i><span>activity</span></div>
+    <div class="icon"><i data-lucide="heart-pulse"></i><span>pulse</span></div>
+    <div class="icon"><i data-lucide="stethoscope"></i><span>stethoscope</span></div>
+    <div class="icon"><i data-lucide="file-text"></i><span>file</span></div>
+    <div class="icon"><i data-lucide="pill"></i><span>pill</span></div>
+    <div class="icon"><i data-lucide="flask-conical"></i><span>flask</span></div>
+    <div class="icon"><i data-lucide="user-round"></i><span>user</span></div>
+    <div class="icon"><i data-lucide="hospital"></i><span>hospital</span></div>
+    <div class="icon accent"><i data-lucide="zap"></i><span>zap</span></div>
+    <div class="icon"><i data-lucide="lock"></i><span>lock</span></div>
+    <div class="icon"><i data-lucide="search"></i><span>search</span></div>
+    <div class="icon"><i data-lucide="bell"></i><span>bell</span></div>
+    <div class="icon"><i data-lucide="settings"></i><span>settings</span></div>
+    <div class="icon"><i data-lucide="terminal"></i><span>terminal</span></div>
+    <div class="icon"><i data-lucide="git-branch"></i><span>branch</span></div>
+    <div class="icon"><i data-lucide="key"></i><span>key</span></div>
+    <div class="icon"><i data-lucide="database"></i><span>database</span></div>
+    <div class="icon"><i data-lucide="webhook"></i><span>webhook</span></div>
+    <div class="icon"><i data-lucide="arrow-right"></i><span>arrow</span></div>
+    <div class="icon"><i data-lucide="check"></i><span>check</span></div>
+  </div>
+</div>
+<script>lucide.createIcons();</script>
+</body>
+</html>

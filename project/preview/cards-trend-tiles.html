@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"/>
+<title>Card · trend tile</title>
+<link rel="stylesheet" href="../colors_and_type.css"/>
+<style>
+  html, body { margin: 0; padding: 0; background: var(--bg-0); }
+  .frame { width: 700px; padding: 24px; box-sizing: border-box; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; }
+  .card {
+    background: var(--bg-1); border: 1px solid var(--border-1); border-radius: 10px;
+    padding: 18px; display: flex; flex-direction: column; gap: 10px; min-height: 168px;
+  }
+  .row { display: flex; justify-content: space-between; align-items: center; }
+  .label { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--fg-3); }
+  .val { font-family: var(--font-display); font-weight: 600; font-size: 28px; letter-spacing: -0.02em; color: var(--fg-1); line-height: 1; }
+  .delta { font-family: var(--font-mono); font-size: 11px; color: var(--success); }
+  .delta.dn { color: var(--danger); }
+  .arrow { color: var(--fg-3); }
+  /* sparkline */
+  .spark { height: 44px; margin-top: auto; }
+</style>
+</head>
+<body>
+<div class="frame">
+  <div class="card">
+    <div class="row">
+      <span class="label">Webhooks delivered</span>
+      <span class="arrow">↗</span>
+    </div>
+    <div class="val">99.99%</div>
+    <span class="delta">● Live · 24h</span>
+    <svg class="spark" viewBox="0 0 200 44" preserveAspectRatio="none">
+      <polyline points="0,30 20,28 40,26 60,22 80,18 100,20 120,14 140,16 160,10 180,12 200,8" fill="none" stroke="#34D399" stroke-width="1.5"/>
+    </svg>
+  </div>
+  <div class="card">
+    <div class="row">
+      <span class="label">Avg. retrieval</span>
+      <span class="arrow">↘</span>
+    </div>
+    <div class="val">3.2<span style="font-size:14px; color:var(--fg-3); margin-left:4px;">s</span></div>
+    <span class="delta">↓ 0.4s vs last wk</span>
+    <svg class="spark" viewBox="0 0 200 44" preserveAspectRatio="none">
+      <polyline points="0,12 20,16 40,14 60,20 80,18 100,22 120,20 140,26 160,24 180,30 200,28" fill="none" stroke="#A78BFA" stroke-width="1.5"/>
+    </svg>
+  </div>
+  <div class="card">
+    <div class="row">
+      <span class="label">Errors · last 24h</span>
+      <span class="arrow">↗</span>
+    </div>
+    <div class="val">14</div>
+    <span class="delta dn">↑ 4 vs yesterday</span>
+    <svg class="spark" viewBox="0 0 200 44" preserveAspectRatio="none">
+      <polyline points="0,32 20,30 40,28 60,26 80,30 100,24 120,22 140,18 160,14 180,12 200,10" fill="none" stroke="#F87171" stroke-width="1.5"/>
+    </svg>
+  </div>
+</div>
+</body>
+</html>

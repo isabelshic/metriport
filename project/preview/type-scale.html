@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"/>
+<title>Type scale</title>
+<link rel="stylesheet" href="../colors_and_type.css"/>
+<style>
+  html, body { margin: 0; padding: 0; background: var(--bg-0); }
+  .frame { width: 700px; padding: 22px 32px; box-sizing: border-box; display: flex; flex-direction: column; gap: 6px; }
+  .row { display: flex; align-items: baseline; gap: 18px; padding: 4px 0; border-bottom: 1px solid var(--border-1); }
+  .row:last-child { border-bottom: 0; }
+  .sample { font-family: var(--font-display); color: var(--fg-1); letter-spacing: -0.02em; flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; }
+  .meta { font-family: var(--font-mono); font-size: 11px; color: var(--fg-3); letter-spacing: 0.06em; text-transform: uppercase; white-space: nowrap; }
+</style>
+</head>
+<body>
+<div class="frame">
+  <div class="row"><span class="sample" style="font-size:48px; font-weight:600; line-height:1;">Display</span><span class="meta">64 / Display · 600</span></div>
+  <div class="row"><span class="sample" style="font-size:40px; font-weight:600; line-height:1.05;">Heading 1</span><span class="meta">48 / H1 · 600</span></div>
+  <div class="row"><span class="sample" style="font-size:30px; font-weight:600; line-height:1.1;">Heading 2</span><span class="meta">36 / H2 · 600</span></div>
+  <div class="row"><span class="sample" style="font-size:22px; font-weight:500; line-height:1.2;">Heading 3</span><span class="meta">26 / H3 · 500</span></div>
+  <div class="row"><span class="sample" style="font-size:18px; font-weight:500; line-height:1.25;">Heading 4</span><span class="meta">20 / H4 · 500</span></div>
+  <div class="row"><span class="sample" style="font-family: var(--font-body); font-size:16px; font-weight:400; line-height:1.5; letter-spacing:0;">Body — Roboto regular at 16px</span><span class="meta">16 / Body · 400</span></div>
+  <div class="row"><span class="sample" style="font-family: var(--font-mono); font-size:12px; font-weight:500; line-height:1.4; letter-spacing:0.08em; text-transform:uppercase; color: var(--fg-3);">EYEBROW · DM MONO</span><span class="meta">12 / Mono · 500</span></div>
+</div>
+</body>
+</html>

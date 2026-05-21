@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"/>
+<title>Card · hairline list</title>
+<link rel="stylesheet" href="../colors_and_type.css"/>
+<style>
+  html, body { margin: 0; padding: 0; background: var(--bg-0); }
+  .frame { width: 700px; padding: 24px; box-sizing: border-box; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .card {
+    background: var(--bg-1); border-radius: 10px; padding: 22px 22px 18px;
+    display: flex; flex-direction: column; gap: 14px;
+    border: 1px solid var(--border-1);
+  }
+  .label {
+    font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.08em;
+    text-transform: uppercase; color: var(--fg-3); margin: 0;
+  }
+  .rows { display: flex; flex-direction: column; gap: 0; }
+  .row {
+    display: flex; justify-content: space-between; align-items: baseline;
+    padding: 10px 0; border-bottom: 1px solid var(--border-1);
+  }
+  .row .k { font-family: var(--font-body); font-size: 15px; color: var(--fg-1); }
+  .row .v { font-family: var(--font-mono); font-size: 14px; color: var(--fg-1); font-variant-numeric: tabular-nums; }
+  .foot { display: flex; align-items: center; justify-content: space-between; margin-top: 4px; }
+  .foot .more { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--fg-3); }
+  .pill {
+    font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase;
+    color: var(--fg-1); border: 1px solid var(--border-2); border-radius: 999px;
+    padding: 6px 14px; background: transparent; cursor: pointer;
+  }
+  .pill:hover { background: var(--bg-2); }
+
+  /* split version */
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; padding-top: 6px; }
+  .split .v {
+    font-family: var(--font-display); font-weight: 600; font-size: 36px;
+    color: var(--fg-1); letter-spacing: -0.02em; line-height: 1;
+  }
+  .split .v .sub {
+    font-family: var(--font-body); font-weight: 400; font-size: 14px;
+    color: var(--fg-2); letter-spacing: 0; margin-left: 6px;
+  }
+  .split .cap { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--fg-3); margin-top: 6px; }
+</style>
+</head>
+<body>
+<div class="frame">
+  <div class="card">
+    <p class="label">Source networks</p>
+    <div class="rows">
+      <div class="row"><span class="k">CommonWell</span><span class="v">38k</span></div>
+      <div class="row"><span class="k">Carequality</span><span class="v">6.4k</span></div>
+      <div class="row"><span class="k">eHealth Exchange</span><span class="v">4.2k</span></div>
+    </div>
+    <div class="foot">
+      <span class="more">+19 networks</span>
+      <button class="pill">View all networks</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <p class="label">Patient distribution</p>
+    <div class="split">
+      <div>
+        <div class="v">32<span class="sub">% pediatric</span></div>
+        <div class="cap">< 18 years</div>
+      </div>
+      <div>
+        <div class="v">68<span class="sub">% adult</span></div>
+        <div class="cap">≥ 18 years</div>
+      </div>
+    </div>
+    <div class="rows" style="margin-top: 10px;">
+      <div class="row"><span class="k">Avg. age</span><span class="v">47.3 yr</span></div>
+      <div class="row"><span class="k">Cohort</span><span class="v">12,408</span></div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

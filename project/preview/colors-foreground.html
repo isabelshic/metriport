@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"/>
+<title>Foreground / text colors</title>
+<link rel="stylesheet" href="../colors_and_type.css"/>
+<style>
+  html, body { margin: 0; padding: 0; background: var(--bg-0); }
+  .frame { width: 700px; padding: 22px 32px; box-sizing: border-box; }
+  .row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .col { border-left: 1px solid var(--border-1); padding-left: 14px; }
+  .col:first-child { border-left: 0; padding-left: 0; }
+  .sample { font-family: var(--font-display); font-weight: 500; font-size: 32px; letter-spacing: -0.02em; line-height: 1; }
+  .name { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--fg-3); margin-top: 18px; }
+  .val  { font-family: var(--font-mono); font-size: 11px; color: var(--fg-3); margin-top: 2px; }
+  .title { font-family: var(--font-display); font-weight: 600; font-size: 14px; color: var(--fg-1); margin: 0 0 14px; letter-spacing: 0.01em;}
+</style>
+</head>
+<body>
+<div class="frame">
+  <p class="title">Foreground · Text hierarchy</p>
+  <div class="row">
+    <div class="col">
+      <div class="sample" style="color: #F4F4F6;">Aa</div>
+      <div class="name">fg-1</div><div class="val">primary · 100%</div>
+    </div>
+    <div class="col">
+      <div class="sample" style="color: rgba(244,244,246,0.72);">Aa</div>
+      <div class="name">fg-2</div><div class="val">secondary · 72%</div>
+    </div>
+    <div class="col">
+      <div class="sample" style="color: rgba(244,244,246,0.48);">Aa</div>
+      <div class="name">fg-3</div><div class="val">muted · 48%</div>
+    </div>
+    <div class="col">
+      <div class="sample" style="color: rgba(244,244,246,0.28);">Aa</div>
+      <div class="name">fg-4</div><div class="val">disabled · 28%</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

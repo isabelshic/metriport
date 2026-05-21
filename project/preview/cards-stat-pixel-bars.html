@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"/>
+<title>Card · stat + pixel bars</title>
+<link rel="stylesheet" href="../colors_and_type.css"/>
+<style>
+  html, body { margin: 0; padding: 0; background: var(--bg-0); }
+  .frame { width: 700px; padding: 24px; box-sizing: border-box; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .card {
+    background: var(--bg-1); border-radius: 10px; padding: 22px;
+    display: flex; flex-direction: column; gap: 14px;
+    border: 1px solid var(--border-1);
+  }
+  .card.light { background: #C8CDDC; color: #0A0A0B; border-color: transparent; }
+  .card.accent { background: #2A1F45; border-color: transparent; }
+  .card.accent .label, .card.accent .meta { color: rgba(244,244,246,0.6); }
+  .head { display: flex; justify-content: space-between; align-items: flex-start; }
+  .label {
+    font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.08em;
+    text-transform: uppercase; color: var(--fg-3);
+  }
+  .card.light .label { color: rgba(10,10,11,0.55); }
+  .icn {
+    width: 28px; height: 28px; border-radius: 4px;
+    background: var(--bg-2); display: flex; align-items: center; justify-content: center;
+    color: var(--fg-3);
+  }
+  .card.light .icn { background: rgba(10,10,11,0.10); color: rgba(10,10,11,0.7); }
+  .card.accent .icn { background: rgba(255,255,255,0.06); color: rgba(244,244,246,0.6); }
+  .icn svg { width: 14px; height: 14px; }
+  .val {
+    font-family: var(--font-display); font-weight: 600; font-size: 44px;
+    line-height: 0.98; letter-spacing: -0.025em; color: inherit;
+  }
+  .val .unit { font-size: 22px; color: var(--fg-3); margin-left: 4px; letter-spacing: 0; }
+  .card.light .val .unit { color: rgba(10,10,11,0.45); }
+  .card.accent .val .unit { color: rgba(244,244,246,0.5); }
+  .bars { display: flex; align-items: flex-end; gap: 4px; height: 90px; margin-top: 4px; }
+  .bars .b { width: 14px; border-radius: 1px; }
+  .meta { font-family: var(--font-mono); font-size: 11px; color: var(--fg-3); letter-spacing: 0.04em; }
+</style>
+</head>
+<body>
+<div class="frame">
+  <!-- Dark variant -->
+  <div class="card">
+    <div class="head">
+      <span class="label">Patients linked</span>
+      <span class="icn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="16" rx="1"/><path d="M3 9h18M8 3v4M16 3v4"/></svg></span>
+    </div>
+    <div class="val">12,408</div>
+    <div class="bars">
+      <div class="b" style="height: 24%; background: var(--fg-1);"></div>
+      <div class="b" style="height: 30%; background: var(--fg-1);"></div>
+      <div class="b" style="height: 55%; background: var(--fg-1);"></div>
+      <div class="b" style="height: 90%; background: var(--fg-1);"></div>
+      <div class="b" style="height: 68%; background: var(--fg-1);"></div>
+      <div class="b" style="height: 42%; background: var(--fg-1);"></div>
+      <div class="b" style="height: 36%; background: var(--fg-1);"></div>
+      <div class="b" style="height: 22%; background: var(--fg-4);"></div>
+      <div class="b" style="height: 14%; background: var(--fg-4);"></div>
+      <div class="b" style="height: 10%; background: var(--fg-4);"></div>
+    </div>
+  </div>
+
+  <!-- Light variant -->
+  <div class="card light">
+    <div class="head">
+      <span class="label">Records pulled · wk</span>
+      <span class="icn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 17l6-6 4 4 8-8"/><path d="M14 7h6v6"/></svg></span>
+    </div>
+    <div class="val">2.1<span class="unit">M</span></div>
+    <div class="bars">
+      <div class="b" style="height: 30%; background: #0A0A0B;"></div>
+      <div class="b" style="height: 44%; background: #0A0A0B;"></div>
+      <div class="b" style="height: 60%; background: #0A0A0B;"></div>
+      <div class="b" style="height: 50%; background: #0A0A0B;"></div>
+      <div class="b" style="height: 78%; background: #0A0A0B;"></div>
+      <div class="b" style="height: 92%; background: #0A0A0B;"></div>
+      <div class="b" style="height: 70%; background: #0A0A0B;"></div>
+      <div class="b" style="height: 36%; background: rgba(10,10,11,0.25);"></div>
+      <div class="b" style="height: 22%; background: rgba(10,10,11,0.25);"></div>
+      <div class="b" style="height: 14%; background: rgba(10,10,11,0.25);"></div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

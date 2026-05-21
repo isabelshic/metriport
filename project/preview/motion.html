@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"/>
+<title>Motion</title>
+<link rel="stylesheet" href="../colors_and_type.css"/>
+<style>
+  html, body { margin: 0; padding: 0; background: var(--bg-0); }
+  .frame { width: 700px; padding: 22px 32px; box-sizing: border-box; }
+  .title { font-family: var(--font-display); font-weight: 600; font-size: 14px; color: var(--fg-1); margin: 0 0 14px; letter-spacing: 0.01em;}
+  .row { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .group h5 { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--fg-3); margin: 0 0 10px; }
+  .token { display: flex; justify-content: space-between; padding: 7px 0; border-bottom: 1px solid var(--border-1); font-family: var(--font-mono); font-size: 12px; }
+  .token .k { color: var(--fg-2); }
+  .token .v { color: var(--fg-1); }
+  .ease-vis { height: 36px; margin-top: 8px; position: relative; background: var(--bg-1); border-radius: 4px; overflow: hidden; }
+  .ease-vis .dot { position: absolute; top: 12px; width: 12px; height: 12px; border-radius: 999px; background: var(--accent); animation: glide 1.8s var(--ease-out) infinite; }
+  @keyframes glide {
+    0%, 10% { left: 4%; opacity: 1; }
+    50%     { left: 92%; opacity: 1; }
+    60%, 100% { left: 4%; opacity: 0.4; }
+  }
+  :root { --ease-out: cubic-bezier(0.2, 0, 0.2, 1); }
+</style>
+</head>
+<body>
+<div class="frame">
+  <p class="title">Motion · fast, linear-ish, no bounce</p>
+  <div class="row">
+    <div class="group">
+      <h5>Duration</h5>
+      <div class="token"><span class="k">instant</span><span class="v">60ms</span></div>
+      <div class="token"><span class="k">fast</span><span class="v">120ms</span></div>
+      <div class="token"><span class="k">base</span><span class="v">200ms</span></div>
+    </div>
+    <div class="group">
+      <h5>Easing</h5>
+      <div class="token"><span class="k">ease-out</span><span class="v">cubic-bezier(.2,0,.2,1)</span></div>
+      <div class="ease-vis"><div class="dot"></div></div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

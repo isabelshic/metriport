@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"/>
+<title>Graphic · no signal</title>
+<link rel="stylesheet" href="../colors_and_type.css"/>
+<style>
+  html, body { margin: 0; padding: 0; background: var(--bg-0); }
+  .frame { width: 700px; padding: 24px; box-sizing: border-box; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .card { background: var(--bg-1); border: 1px solid var(--border-1); border-radius: 10px; padding: 22px; display: flex; flex-direction: column; gap: 12px; min-height: 240px; }
+  .label { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--fg-3); }
+  .burst { flex: 1; display: flex; align-items: center; justify-content: center; }
+  .burst svg { width: 180px; height: 180px; }
+  .info { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.04em; color: var(--fg-3); }
+  .info b { color: var(--fg-1); }
+  .right-stack { display: flex; flex-direction: column; gap: 10px; flex: 1; justify-content: center; }
+  .stat-row { display: flex; justify-content: space-between; padding: 9px 0; border-bottom: 1px solid var(--border-1); font-family: var(--font-mono); font-size: 13px; }
+  .stat-row:last-child { border-bottom: 0; }
+  .stat-row .k { color: var(--fg-3); letter-spacing: 0.04em; }
+  .stat-row .v { color: var(--fg-1); }
+  .stat-row .v.dead { color: var(--danger); }
+</style>
+</head>
+<body>
+<div class="frame">
+  <div class="card">
+    <span class="label">HIE · CONNECTION STATUS</span>
+    <div class="burst">
+      <svg viewBox="0 0 200 200" fill="none">
+        <!-- radial burst: 8 spokes, gaps in the middle -->
+        <g stroke="#F4F4F6" stroke-width="3" stroke-linecap="square">
+          <line x1="100" y1="14" x2="100" y2="60"/>
+          <line x1="100" y1="186" x2="100" y2="140"/>
+          <line x1="14" y1="100" x2="60" y2="100"/>
+          <line x1="186" y1="100" x2="140" y2="100"/>
+          <line x1="40" y1="40" x2="74" y2="74"/>
+          <line x1="160" y1="160" x2="126" y2="126"/>
+          <line x1="40" y1="160" x2="74" y2="126"/>
+          <line x1="160" y1="40" x2="126" y2="74"/>
+        </g>
+        <text x="100" y="105" text-anchor="middle" font-family="DM Mono, monospace" font-size="14" letter-spacing="0.10em" fill="#F4F4F6">NO SIGNAL</text>
+      </svg>
+    </div>
+    <span class="info">PROVIDER · <b>STELLARIS NORTH MED</b> · DOWN 14m</span>
+  </div>
+  <div class="card">
+    <span class="label">SOURCE HEALTH · 5 MIN WINDOW</span>
+    <div class="right-stack">
+      <div class="stat-row"><span class="k">CommonWell</span><span class="v">● 100%</span></div>
+      <div class="stat-row"><span class="k">Carequality</span><span class="v">● 99.4%</span></div>
+      <div class="stat-row"><span class="k">eHealth Exchange</span><span class="v">● 98.2%</span></div>
+      <div class="stat-row"><span class="k">Stellaris N. Med</span><span class="v dead">● OFFLINE</span></div>
+      <div class="stat-row"><span class="k">Pacific HIE</span><span class="v">● 99.9%</span></div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

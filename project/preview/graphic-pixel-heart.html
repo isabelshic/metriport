@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"/>
+<title>Graphic · pixel heart</title>
+<link rel="stylesheet" href="../colors_and_type.css"/>
+<style>
+  html, body { margin: 0; padding: 0; background: var(--bg-0); }
+  .frame { width: 700px; padding: 24px; box-sizing: border-box; display: grid; grid-template-columns: 1.4fr 1fr; gap: 16px; align-items: stretch; }
+  .card { background: var(--bg-1); border: 1px solid var(--border-1); border-radius: 10px; padding: 22px; display: flex; flex-direction: column; gap: 14px; }
+  .row { display: flex; justify-content: space-between; align-items: baseline; }
+  .label { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--fg-3); }
+  .visit { font-family: var(--font-mono); font-size: 12px; color: var(--fg-1); letter-spacing: 0.04em; }
+  .visit::after { content: ' →'; color: var(--accent-bright); }
+  .heart-wrap { flex: 1; display: flex; align-items: center; justify-content: center; padding: 14px 0; }
+  .heart { display: grid; grid-template-columns: repeat(14, 14px); gap: 2px; }
+  .heart .px { width: 14px; height: 14px; }
+  .on { background: var(--fg-1); }
+  .accent { background: var(--accent-bright); }
+  .off { background: transparent; }
+  .meta-rows .mrow {
+    display: flex; justify-content: space-between; padding: 9px 0;
+    border-bottom: 1px solid var(--border-1); font-family: var(--font-mono); font-size: 12px;
+  }
+  .meta-rows .mrow:last-child { border-bottom: 0; }
+  .meta-rows .k { color: var(--fg-3); letter-spacing: 0.04em; }
+  .meta-rows .v { color: var(--fg-1); }
+</style>
+</head>
+<body>
+<div class="frame">
+  <div class="card">
+    <div class="row">
+      <span class="label">CARDIOLOGY · CARDIO_RPT_2401</span>
+      <span class="visit">Visit</span>
+    </div>
+    <div class="heart-wrap">
+      <!-- 14×12 pixel heart -->
+      <div class="heart">
+        <!-- row 1 -->
+        <span class="px off"></span><span class="px off"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px off"></span><span class="px off"></span><span class="px off"></span><span class="px off"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px off"></span><span class="px off"></span>
+        <!-- row 2 -->
+        <span class="px off"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px off"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px off"></span>
+        <!-- row 3 -->
+        <span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span>
+        <!-- row 4 -->
+        <span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span>
+        <!-- row 5 -->
+        <span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px accent"></span><span class="px accent"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span>
+        <!-- row 6 -->
+        <span class="px off"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px off"></span>
+        <!-- row 7 -->
+        <span class="px off"></span><span class="px off"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px off"></span><span class="px off"></span>
+        <!-- row 8 -->
+        <span class="px off"></span><span class="px off"></span><span class="px off"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px off"></span><span class="px off"></span><span class="px off"></span>
+        <!-- row 9 -->
+        <span class="px off"></span><span class="px off"></span><span class="px off"></span><span class="px off"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px off"></span><span class="px off"></span><span class="px off"></span><span class="px off"></span>
+        <!-- row 10 -->
+        <span class="px off"></span><span class="px off"></span><span class="px off"></span><span class="px off"></span><span class="px off"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px on"></span><span class="px off"></span><span class="px off"></span><span class="px off"></span><span class="px off"></span><span class="px off"></span>
+        <!-- row 11 -->
+        <span class="px off"></span><span class="px off"></span><span class="px off"></span><span class="px off"></span><span class="px off"></span><span class="px off"></span><span class="px on"></span><span class="px on"></span><span class="px off"></span><span class="px off"></span><span class="px off"></span><span class="px off"></span><span class="px off"></span><span class="px off"></span>
+      </div>
+    </div>
+  </div>
+  <div class="card">
+    <span class="label">PATIENT VITALS</span>
+    <div class="meta-rows" style="margin-top: 4px;">
+      <div class="mrow"><span class="k">HR</span><span class="v">72 bpm</span></div>
+      <div class="mrow"><span class="k">BP</span><span class="v">118 / 76</span></div>
+      <div class="mrow"><span class="k">SpO₂</span><span class="v">98%</span></div>
+      <div class="mrow"><span class="k">Temp</span><span class="v">36.8 °C</span></div>
+      <div class="mrow"><span class="k">RR</span><span class="v">14 /min</span></div>
+      <div class="mrow"><span class="k">Last sync</span><span class="v">3s ago</span></div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

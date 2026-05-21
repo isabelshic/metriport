@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"/>
+<title>Badges</title>
+<link rel="stylesheet" href="../colors_and_type.css"/>
+<style>
+  html, body { margin: 0; padding: 0; background: var(--bg-0); }
+  .frame { width: 700px; padding: 22px 32px; box-sizing: border-box; }
+  .title { font-family: var(--font-display); font-weight: 600; font-size: 14px; color: var(--fg-1); margin: 0 0 4px;}
+  .sub { font-family: var(--font-mono); font-size: 11px; color: var(--fg-3); letter-spacing: 0.08em; text-transform: uppercase; margin: 0 0 16px;}
+  .row { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 14px; align-items: center; }
+  .row .grp { font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--fg-3); width: 80px; }
+  .badge.solid { background: var(--accent); color: white; }
+</style>
+</head>
+<body>
+<div class="frame">
+  <p class="title">Badges & pills</p>
+  <p class="sub">Status, env, and resource tags</p>
+  <div class="row">
+    <span class="grp">Status</span>
+    <span class="badge badge-success">● Live</span>
+    <span class="badge badge-warn">● Pending</span>
+    <span class="badge badge-danger">● Failed</span>
+    <span class="badge badge-info">● Sandbox</span>
+    <span class="badge">● Idle</span>
+  </div>
+  <div class="row">
+    <span class="grp">Type</span>
+    <span class="badge badge-accent">FHIR R4</span>
+    <span class="badge badge-accent">C-CDA</span>
+    <span class="badge badge-accent">PDF</span>
+    <span class="badge solid">PRO</span>
+    <span class="badge">HIPAA</span>
+  </div>
+  <div class="row">
+    <span class="grp">Counts</span>
+    <span class="badge badge-success">+12 new</span>
+    <span class="badge">128 records</span>
+    <span class="badge badge-info">v2</span>
+  </div>
+</div>
+</body>
+</html>

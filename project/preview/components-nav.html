@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"/>
+<title>Nav</title>
+<link rel="stylesheet" href="../colors_and_type.css"/>
+<style>
+  html, body { margin: 0; padding: 0; background: var(--bg-0); }
+  .frame { width: 700px; box-sizing: border-box; }
+  .nav { display: flex; align-items: center; gap: 28px; padding: 0 24px; height: 60px; border-bottom: 1px solid var(--border-1); background: var(--bg-0); }
+  .nav .brand { display: flex; align-items: center; gap: 8px; font-family: var(--font-display); font-weight: 600; font-size: 18px; letter-spacing: -0.01em; color: var(--fg-1); margin-right: 6px;}
+  .nav .brand svg { width: 24px; height: 24px; }
+  .nav .links { display: flex; gap: 22px; }
+  .nav .links a { font-family: var(--font-body); font-size: 14px; color: var(--fg-2); text-decoration: none; }
+  .nav .links a.active { color: var(--fg-1); }
+  .nav .links a.active::after {
+    content: ''; display: block; height: 1px; background: var(--accent);
+    margin-top: 18px; margin-bottom: -19px;
+  }
+  .nav .spacer { flex: 1; }
+  .nav .btn { height: 32px; padding: 0 14px; font-size: 13px; }
+  .crumbs { padding: 12px 24px; font-family: var(--font-mono); font-size: 12px; color: var(--fg-3); letter-spacing: 0.02em; border-bottom: 1px solid var(--border-1);}
+  .crumbs .sep { color: var(--fg-4); margin: 0 8px; }
+  .crumbs .cur { color: var(--fg-1); }
+</style>
+</head>
+<body>
+<div class="frame">
+  <div class="nav">
+    <span class="brand">
+      <svg viewBox="0 0 40 40" fill="none">
+        <path d="M8 30 L8 11 L14 11 L20 22 L26 11 L32 11 L32 30" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" stroke-linejoin="miter" fill="none"/>
+        <circle cx="20" cy="22" r="2.25" fill="#8B5CF6"/>
+      </svg>
+      Metriport
+    </span>
+    <div class="links">
+      <a class="active" href="#">Medical API</a>
+      <a href="#">Dashboard</a>
+      <a href="#">Docs</a>
+      <a href="#">Pricing</a>
+      <a href="#">About</a>
+    </div>
+    <span class="spacer"></span>
+    <button class="btn btn-secondary">Sign in</button>
+    <button class="btn btn-primary">Book demo</button>
+  </div>
+  <div class="crumbs">
+    DASHBOARD <span class="sep">/</span> PATIENTS <span class="sep">/</span> <span class="cur">ADAMS, JORDAN</span>
+  </div>
+</div>
+</body>
+</html>

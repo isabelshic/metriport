@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"/>
+<title>Code block</title>
+<link rel="stylesheet" href="../colors_and_type.css"/>
+<style>
+  html, body { margin: 0; padding: 0; background: var(--bg-0); }
+  .frame { width: 700px; padding: 22px 32px; box-sizing: border-box; }
+  .title { font-family: var(--font-display); font-weight: 600; font-size: 14px; color: var(--fg-1); margin: 0 0 14px;}
+  pre {
+    margin: 0;
+    background: var(--bg-1);
+    border: 1px solid var(--border-1);
+    padding: 16px 18px;
+    font-family: var(--font-mono);
+    font-size: 13px;
+    line-height: 1.55;
+    color: var(--fg-2);
+    overflow-x: auto;
+  }
+  .k  { color: var(--accent-bright); }
+  .s  { color: #86efac; }
+  .c  { color: var(--fg-3); }
+  .fn { color: #93c5fd; }
+  .n  { color: #f9a8d4; }
+  .tab {
+    display: inline-flex; gap: 0; margin-bottom: -1px;
+  }
+  .tab div {
+    font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase;
+    padding: 7px 12px; color: var(--fg-3); border: 1px solid var(--border-1); border-bottom: 0;
+    background: var(--bg-0);
+  }
+  .tab div.on { background: var(--bg-1); color: var(--fg-1); }
+</style>
+</head>
+<body>
+<div class="frame">
+  <p class="title">Code block · curl</p>
+  <div class="tab"><div class="on">curl</div><div>node</div><div>python</div></div>
+<pre>
+<span class="c"># Retrieve a patient's consolidated medical record</span>
+<span class="k">curl</span> https://api.metriport.com/medical/v1/patient/<span class="n">{id}</span>/consolidated \
+  -H <span class="s">"x-api-key: $METRIPORT_API_KEY"</span> \
+  -H <span class="s">"content-type: application/json"</span>
+</pre>
+</div>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"/>
+<title>Card · big % hero</title>
+<link rel="stylesheet" href="../colors_and_type.css"/>
+<style>
+  html, body { margin: 0; padding: 0; background: var(--bg-0); }
+  .frame { width: 700px; padding: 24px; box-sizing: border-box; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .card { border-radius: 10px; padding: 22px; display: flex; flex-direction: column; gap: 18px; min-height: 220px; }
+  .card.accent { background: #C5B5F2; color: #0A0A0B; }
+  .card.dark { background: var(--bg-1); border: 1px solid var(--border-1); color: var(--fg-1); }
+
+  .label { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; }
+  .card.accent .label { color: rgba(10,10,11,0.55); }
+  .card.dark .label { color: var(--fg-3); }
+
+  .hero {
+    font-family: var(--font-display); font-weight: 600; font-size: 76px;
+    line-height: 0.95; letter-spacing: -0.03em;
+  }
+  .hero .pct { font-size: 36px; vertical-align: 0.30em; margin-left: 6px; }
+  .card.accent .hero .pct { color: rgba(10,10,11,0.55); }
+  .card.dark .hero .pct { color: var(--fg-3); }
+
+  /* Pixel dot timeline */
+  .dots { display: grid; grid-template-columns: repeat(16, 1fr); gap: 5px; margin-top: auto; }
+  .dot { width: 12px; height: 12px; border-radius: 999px; }
+  .card.accent .dot { background: rgba(10,10,11,0.25); }
+  .card.accent .dot.on { background: #0A0A0B; }
+  .card.dark .dot { background: var(--bg-3); }
+  .card.dark .dot.on { background: var(--accent-bright); }
+
+  .axis { display: flex; justify-content: space-between; font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.06em; }
+  .card.accent .axis { color: rgba(10,10,11,0.55); }
+  .card.dark .axis { color: var(--fg-3); }
+</style>
+</head>
+<body>
+<div class="frame">
+  <div class="card accent">
+    <span class="label">API calls · 7-day</span>
+    <div class="hero">+247<span class="pct">%</span></div>
+    <div class="dots">
+      <span class="dot on"></span><span class="dot on"></span><span class="dot on"></span><span class="dot"></span><span class="dot on"></span><span class="dot on"></span><span class="dot on"></span><span class="dot on"></span>
+      <span class="dot on"></span><span class="dot"></span><span class="dot on"></span><span class="dot on"></span><span class="dot on"></span><span class="dot on"></span><span class="dot on"></span><span class="dot on"></span>
+    </div>
+    <div class="axis"><span>14 May</span><span>21 May</span></div>
+  </div>
+
+  <div class="card dark">
+    <span class="label">Time-to-data · improvement</span>
+    <div class="hero">+65.5<span class="pct">%</span></div>
+    <div class="dots">
+      <span class="dot"></span><span class="dot"></span><span class="dot on"></span><span class="dot"></span><span class="dot on"></span><span class="dot on"></span><span class="dot"></span><span class="dot on"></span>
+      <span class="dot on"></span><span class="dot on"></span><span class="dot on"></span><span class="dot"></span><span class="dot on"></span><span class="dot on"></span><span class="dot on"></span><span class="dot on"></span>
+    </div>
+    <div class="axis"><span>Dec</span><span>May</span></div>
+  </div>
+</div>
+</body>
+</html>
